@@ -18,11 +18,11 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Thesis Parsing
 
-- [ ] **THES-01**: System can parse PDF thesis files and extract text content
-- [ ] **THES-02**: System can parse markdown thesis files
-- [ ] **THES-03**: System extracts chapter/section structure from parsed thesis
-- [ ] **THES-04**: System handles academic PDF features (columns, footnotes, figure captions, table captions)
-- [ ] **THES-05**: System chunks thesis into section-level segments to avoid context window degradation
+- [x] **THES-01**: System can parse PDF thesis files and extract text content
+- [x] **THES-02**: System can parse markdown thesis files
+- [x] **THES-03**: System extracts chapter/section structure from parsed thesis
+- [x] **THES-04**: System handles academic PDF features (columns, footnotes, figure captions, table captions)
+- [x] **THES-05**: System chunks thesis into section-level segments to avoid context window degradation
 
 ### Opponent Research
 
@@ -133,11 +133,11 @@ Which phases cover which requirements. Updated during roadmap creation.
 | COMP-03 | Phase 1: Foundation & Configuration | Complete |
 | DOCS-01 | Phase 1: Foundation & Configuration | Complete |
 | DOCS-03 | Phase 1: Foundation & Configuration | Complete |
-| THES-01 | Phase 2: Thesis Parsing | Pending |
-| THES-02 | Phase 2: Thesis Parsing | Pending |
-| THES-03 | Phase 2: Thesis Parsing | Pending |
-| THES-04 | Phase 2: Thesis Parsing | Pending |
-| THES-05 | Phase 2: Thesis Parsing | Pending |
+| THES-01 | Phase 2: Thesis Parsing | Complete |
+| THES-02 | Phase 2: Thesis Parsing | Complete |
+| THES-03 | Phase 2: Thesis Parsing | Complete |
+| THES-04 | Phase 2: Thesis Parsing | Complete |
+| THES-05 | Phase 2: Thesis Parsing | Complete |
 | OPPO-01 | Phase 3: Opponent Research | Pending |
 | OPPO-02 | Phase 3: Opponent Research | Pending |
 | OPPO-03 | Phase 3: Opponent Research | Pending |
