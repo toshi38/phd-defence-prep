@@ -9,7 +9,7 @@ A multi-agent system for [Claude Code](https://code.claude.com/) and [OpenCode](
 3. **Analyze** -- Your thesis is analyzed for methodology, literature gaps, logical vulnerabilities, and overlap with opponent research
 4. **Prepare** -- Predicted questions are generated with suggested responses and preparation materials
 
-> Steps 3-4 are coming in future phases. Phase 2 (research) is available now.
+> Step 4 (predicted questions) is coming in a future phase. Steps 1-3 are available now.
 
 ## Getting Started
 
@@ -254,6 +254,41 @@ The research agent will discover the new server's tools on its next run and use 
 
 - If Academix fails to start, try `uv tool install academix` first to ensure it is installed
 - If PubMed returns no results, verify your NCBI API key is set in your shell environment (`echo $NCBI_API_KEY`)
+
+## Thesis Analysis
+
+The system analyzes your thesis from four complementary perspectives, producing structured critiques that identify areas an opponent would likely probe during the defence. Each analysis agent reads the parsed thesis and opponent profile, then writes section-referenced findings with severity ratings, direct quotes, and specific recommendations.
+
+### Analysis Agents
+
+| Agent | What It Analyzes | Output Location |
+|-------|-----------------|-----------------|
+| Methodology Analyst | Statistical issues, design gaps, missing controls, sampling concerns | `.defence/analysis/methodology/` |
+| Literature Analyst | Uncited papers, outdated references, missing opponent citations, coverage gaps | `.defence/analysis/literature/` |
+| Logic Analyst | Unsupported claims, weak conclusions, unstated assumptions, logical fallacies | `.defence/analysis/logic/` |
+| Overlap Analyst | Opponent research themes vs thesis chapters, high-risk intersection areas | `.defence/analysis/overlap/` |
+
+### Prerequisites
+
+Analysis requires a parsed thesis (`.defence/thesis/thesis.json`) and at least one opponent profile (`.defence/opponent/{name}/opponent-profile.json`). Run thesis parsing and opponent research first.
+
+### Output Format
+
+Each analysis produces two files:
+
+- `{type}-analysis.json` -- structured data consumed by the question prediction agent (Phase 5)
+- `{type}-analysis.md` -- human-readable critique for direct review
+
+For example, the methodology analysis produces `methodology-analysis.json` and `methodology-analysis.md` in `.defence/analysis/methodology/`.
+
+### Interpreting Results
+
+- Findings are ranked by severity (critical > major > minor) and confidence (high > medium > low)
+- Each finding references specific thesis sections and includes direct quotes
+- The overlap analysis highlights which chapters are most likely to draw opponent scrutiny
+- High-risk areas in the overlap matrix are where preparation time should be concentrated
+
+Analysis agents are invoked by the preparation pipeline (`/defence-prep:prepare`). They can also be run individually for focused analysis.
 
 ## Development
 
