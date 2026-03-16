@@ -9,7 +9,7 @@ A multi-agent system for [Claude Code](https://code.claude.com/) and [OpenCode](
 3. **Analyze** -- Your thesis is analyzed for methodology, literature gaps, logical vulnerabilities, and overlap with opponent research
 4. **Prepare** -- Predicted questions are generated with suggested responses and preparation materials
 
-> Steps 2-4 are coming in future phases. Phase 1 provides the configuration system and guided setup.
+> Steps 3-4 are coming in future phases. Phase 2 (research) is available now.
 
 ## Getting Started
 
@@ -185,6 +185,75 @@ The system works without API keys using free, unauthenticated academic APIs. For
 - **Semantic Scholar API key** -- Higher rate limits for broader academic search. [Get one free](https://www.semanticscholar.org/product/api).
 
 Add keys during guided setup (`/defence-prep:setup`) or directly in `defence-config.yaml` under `api_keys:`.
+
+## MCP Servers (Optional)
+
+[MCP (Model Context Protocol)](https://modelcontextprotocol.io/) servers give the system access to academic databases for opponent research. The project ships with two pre-configured servers that the research agent automatically discovers and uses.
+
+### Pre-configured Servers
+
+| Server | Purpose | Requires | Install |
+|--------|---------|----------|---------|
+| [Academix](https://github.com/xingyulu23/Academix) | Semantic Scholar, OpenAlex, arXiv, DBLP, CrossRef | `uv` or `uvx` ([install uv](https://docs.astral.sh/uv/getting-started/installation/)) | `uv tool install academix` |
+| [@cyanheads/pubmed-mcp-server](https://github.com/cyanheads/pubmed-mcp-server) | PubMed E-utilities | Node.js (uses `npx`) + NCBI API key | Runs automatically via `npx` |
+
+### Setup
+
+Both servers are configured in `.mcp.json` at the project root. No manual configuration is needed unless you want to add custom servers.
+
+**Academix** requires `uv` to be installed:
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+uv tool install academix
+```
+
+**PubMed** requires the `NCBI_API_KEY` environment variable to be set:
+
+```bash
+export NCBI_API_KEY=your_key_here
+```
+
+Get a free NCBI API key at [NCBI API Keys](https://ncbiinsights.ncbi.nlm.nih.gov/2017/11/02/new-api-keys-for-the-e-utilities/).
+
+**Semantic Scholar API key** is optional but recommended for higher rate limits:
+
+```bash
+export SEMANTIC_SCHOLAR_API_KEY=your_key_here
+```
+
+Get a free key at [Semantic Scholar API](https://www.semanticscholar.org/product/api).
+
+The system works without either MCP server but results are limited to ORCID data only.
+
+### Adding Custom MCP Servers
+
+You can add field-specific data sources by adding entries to `.mcp.json`. The research agent automatically discovers and uses all available MCP tools.
+
+**Example: Adding a chemistry database MCP server**
+
+```json
+{
+  "mcpServers": {
+    "academix": { "..." : "..." },
+    "pubmed": { "..." : "..." },
+    "chemistry-db": {
+      "command": "npx",
+      "args": ["-y", "chemistry-mcp-server@latest"],
+      "env": {
+        "CHEM_API_KEY": "${CHEM_API_KEY}"
+      }
+    }
+  }
+}
+```
+
+The research agent will discover the new server's tools on its next run and use them alongside the existing sources. No code changes are needed.
+
+### Troubleshooting
+
+- If Academix fails to start, try `uv tool install academix` first to ensure it is installed
+- If PubMed returns no results, verify your NCBI API key is set in your shell environment (`echo $NCBI_API_KEY`)
 
 ## Development
 
