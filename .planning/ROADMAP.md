@@ -85,11 +85,11 @@ Plans:
   3. Logical weakness analysis identifies unsupported claims, weak conclusions, and assumption gaps with specific thesis references
   4. Overlap mapping shows which opponent research themes intersect with which thesis chapters, highlighting the highest-risk intersection areas
   5. README documents the analysis agents and how to interpret their output
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 04-01: TBD
-- [ ] 04-02: TBD
+- [ ] 04-01-PLAN.md — Analysis type schemas (zod), shared types (BaseFinding, Severity, Confidence), per-type schemas (methodology, literature, logic, overlap), dual-output writer with tests, and barrel exports
+- [ ] 04-02-PLAN.md — Four analysis subagent prompts (methodology-analyst, literature-analyst, logic-analyst, overlap-analyst) and README analysis documentation
 
 ### Phase 5: Question Prediction
 **Goal**: Users receive a prioritized list of opponent-specific predicted questions with preparation materials, plus a separate responses document they can consult when stuck
