@@ -9,10 +9,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Configuration & Setup
 
-- [ ] **CONF-01**: User can define opponent details (name, institution, ORCID, known links) via structured YAML/JSON config
-- [ ] **CONF-02**: User can specify thesis file path and format in config
-- [ ] **CONF-03**: User can optionally provide PubMed API credentials in config
-- [ ] **CONF-04**: Config schema is validated with clear error messages for invalid entries
+- [x] **CONF-01**: User can define opponent details (name, institution, ORCID, known links) via structured YAML/JSON config
+- [x] **CONF-02**: User can specify thesis file path and format in config
+- [x] **CONF-03**: User can optionally provide PubMed API credentials in config
+- [x] **CONF-04**: Config schema is validated with clear error messages for invalid entries
 - [ ] **CONF-05**: Guided setup agent walks non-technical users through config creation via conversational Q&A
 - [ ] **CONF-06**: System creates and manages `.defence/` output directory structure
 
@@ -122,10 +122,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CONF-01 | Phase 1: Foundation & Configuration | Pending |
-| CONF-02 | Phase 1: Foundation & Configuration | Pending |
-| CONF-03 | Phase 1: Foundation & Configuration | Pending |
-| CONF-04 | Phase 1: Foundation & Configuration | Pending |
+| CONF-01 | Phase 1: Foundation & Configuration | Complete |
+| CONF-02 | Phase 1: Foundation & Configuration | Complete |
+| CONF-03 | Phase 1: Foundation & Configuration | Complete |
+| CONF-04 | Phase 1: Foundation & Configuration | Complete |
 | CONF-05 | Phase 1: Foundation & Configuration | Pending |
 | CONF-06 | Phase 1: Foundation & Configuration | Pending |
 | COMP-01 | Phase 1: Foundation & Configuration | Pending |
