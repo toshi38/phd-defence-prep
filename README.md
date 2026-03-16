@@ -1,0 +1,159 @@
+# PhD Defence Prep
+
+A multi-agent system for [Claude Code](https://code.claude.com/) and [OpenCode](https://opencode.ai/) that predicts an opponent's most likely PhD defence questions by mapping the intersection between their research expertise and your thesis. Configure your thesis and opponent details, and the system researches publications, analyzes your thesis for weaknesses and overlaps, and generates predicted questions with preparation materials.
+
+## How It Works
+
+1. **Configure** -- Provide your thesis file path and opponent details (name, institution, ORCID, known papers)
+2. **Research** -- The system researches each opponent's publications and areas of expertise
+3. **Analyze** -- Your thesis is analyzed for methodology, literature gaps, logical vulnerabilities, and overlap with opponent research
+4. **Prepare** -- Predicted questions are generated with suggested responses and preparation materials
+
+> Steps 2-4 are coming in future phases. Phase 1 provides the configuration system and guided setup.
+
+## Getting Started
+
+### Prerequisites
+
+- [Claude Code CLI](https://code.claude.com/) (`claude`) or [OpenCode CLI](https://opencode.ai/) (`opencode`)
+- [Node.js](https://nodejs.org/) 20.16+ (for config validation utilities)
+- [Git](https://git-scm.com/) (to clone the repository)
+
+### Installation
+
+```bash
+git clone https://github.com/YOUR_USERNAME/phd-defence-prep.git
+cd phd-defence-prep
+npm install
+```
+
+### Quick Start
+
+**Option A: Guided Setup (recommended for first-time users)**
+
+```bash
+# Start Claude Code with the plugin loaded
+claude --plugin-dir .
+
+# Then run the guided setup
+/defence-prep:setup
+```
+
+The setup wizard will walk you through configuring your thesis path, opponent details, and optional API keys.
+
+**Option B: Manual Configuration**
+
+```bash
+cp defence-config.example.yaml defence-config.yaml
+# Edit defence-config.yaml with your details
+```
+
+Minimum required: set `thesis.path` to your thesis file and add at least one opponent with `name` and `role: primary`.
+
+## Configuration
+
+### Config File
+
+The configuration file is `defence-config.yaml` at the project root. Here is a minimal example:
+
+```yaml
+thesis:
+  path: ./my-thesis.pdf
+opponents:
+  - name: "Prof. Jane Smith"
+    role: primary
+```
+
+### Required Fields
+
+| Field | Description |
+|-------|-------------|
+| `thesis.path` | Path to your thesis file (PDF, markdown, LaTeX, or Word) |
+| `opponents[].name` | Full name of each examiner |
+| `opponents[].role` | At least one must be `"primary"` (deeper research). Others can be `"secondary"` |
+
+### Optional Fields
+
+| Field | Description |
+|-------|-------------|
+| `thesis.format` | File format (auto-detected from extension): `pdf`, `markdown`, `latex`, `docx` |
+| `thesis.title` | Thesis title (auto-extracted if not provided) |
+| `thesis.field` | Academic discipline (helps tailor analysis) |
+| `opponents[].institution` | Opponent's institution |
+| `opponents[].orcid` | ORCID identifier (format: `XXXX-XXXX-XXXX-XXXX`) |
+| `opponents[].links` | Profile URLs (Google Scholar, institutional page) |
+| `opponents[].known_papers` | Specific papers to analyze (DOIs or titles) |
+| `api_keys.ncbi_api_key` | PubMed API key for enhanced search ([get one free](https://ncbiinsights.ncbi.nlm.nih.gov/2017/11/02/new-api-keys-for-the-e-utilities/)) |
+| `api_keys.semantic_scholar_api_key` | Semantic Scholar API key ([get one free](https://www.semanticscholar.org/product/api)) |
+
+### Full Example
+
+See `defence-config.example.yaml` for a fully annotated example with all fields documented inline.
+
+## Available Commands
+
+| Command | Description | Status |
+|---------|-------------|--------|
+| `/defence-prep:setup` | Guided configuration setup | Available |
+| `/defence-prep:status` | Show config and pipeline status | Available |
+| `/defence-prep:validate` | Deep validation of config, files, and MCP servers | Available |
+| `/defence-prep:prepare` | Run the full preparation pipeline | Coming soon |
+| `/defence-prep:mock-defence` | Start an interactive mock defence session | Coming soon |
+
+## Using with OpenCode
+
+OpenCode reads skills from `.claude/skills/` but does not support plugin namespacing. Commands use hyphens instead of colons:
+
+| Claude Code | OpenCode |
+|-------------|----------|
+| `/defence-prep:setup` | `/defence-prep-setup` |
+| `/defence-prep:status` | `/defence-prep-status` |
+| `/defence-prep:validate` | `/defence-prep-validate` |
+| `/defence-prep:prepare` | `/defence-prep-prepare` |
+| `/defence-prep:mock-defence` | `/defence-prep-mock-defence` |
+
+All functionality is identical; only the command names differ.
+
+```bash
+# Start OpenCode in the project directory
+opencode
+
+# Then run the guided setup
+/defence-prep-setup
+```
+
+## Output Directory
+
+The system creates a `.defence/` directory in the project root (gitignored by default). This is where all preparation output is stored.
+
+**Structure:**
+
+```
+.defence/
+  thesis/          # Parsed thesis content and analysis
+  opponent/        # Opponent research profiles
+  analysis/        # Methodology, literature, logic, and overlap analyses
+  mock-sessions/   # Recorded mock defence sessions
+  status.json      # Pipeline state tracking
+```
+
+To track output in git, remove `.defence/` from `.gitignore`.
+
+## API Keys (Optional)
+
+The system works without API keys using free, unauthenticated academic APIs. For better results, you can optionally add:
+
+- **PubMed (NCBI) API key** -- More reliable PubMed searches with higher rate limits. [Get one free](https://ncbiinsights.ncbi.nlm.nih.gov/2017/11/02/new-api-keys-for-the-e-utilities/).
+- **Semantic Scholar API key** -- Higher rate limits for broader academic search. [Get one free](https://www.semanticscholar.org/product/api).
+
+Add keys during guided setup (`/defence-prep:setup`) or directly in `defence-config.yaml` under `api_keys:`.
+
+## Development
+
+- Running tests: `npm test`
+- Type checking: `npm run typecheck`
+- Config schema: `src/config/schema.ts`
+
+## License
+
+TBD
