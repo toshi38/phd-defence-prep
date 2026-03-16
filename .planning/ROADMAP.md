@@ -51,11 +51,12 @@ Plans:
   3. System outputs chapter/section structure that maps to the original thesis organization
   4. System chunks the thesis into section-level segments stored in `.defence/thesis/` for focused analysis
   5. README documents how to provide a thesis and what parsed output to expect
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 02-01: TBD
-- [ ] 02-02: TBD
+- [ ] 02-01-PLAN.md — Install dependencies, shared types contract, test fixtures, and markdown parser
+- [ ] 02-02-PLAN.md — PDF text extraction, heading detection, image extraction, and table detection
+- [ ] 02-03-PLAN.md — Chunker, output writer (JSON + markdown + TOC + references), format detection entry point, status update, and README update
 
 ### Phase 3: Opponent Research
 **Goal**: Users get a comprehensive, verified profile of their opponent's research without fabricated citations, with documentation covering MCP server setup
@@ -160,7 +161,7 @@ Phases execute in numeric order. Phases 2 and 3 can run in parallel (both depend
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Configuration | 3/3 | Complete   | 2026-03-16 |
-| 2. Thesis Parsing | 0/2 | Not started | - |
+| 2. Thesis Parsing | 0/3 | Not started | - |
 | 3. Opponent Research | 0/3 | Not started | - |
 | 4. Thesis Analysis | 0/2 | Not started | - |
 | 5. Question Prediction | 0/2 | Not started | - |
