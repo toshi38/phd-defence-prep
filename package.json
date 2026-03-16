@@ -6,7 +6,8 @@
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "fixtures:generate": "npx tsx test/fixtures/create-sample-pdf.ts"
   },
   "dependencies": {
     "js-yaml": "^4.1.0",
