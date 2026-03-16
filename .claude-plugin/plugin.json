@@ -1,0 +1,5 @@
+{
+  "name": "defence-prep",
+  "description": "PhD defence preparation system - predict opponent questions by mapping research expertise against thesis content",
+  "version": "0.1.0"
+}
