@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 01-01-PLAN.md
-last_updated: "2026-03-16T12:59:24.419Z"
-last_activity: 2026-03-16 — Completed 01-01 Project Init & Config System
+stopped_at: Completed 01-02-PLAN.md
+last_updated: "2026-03-16T13:06:16.043Z"
+last_activity: 2026-03-16 — Completed 01-02 Plugin Structure & Slash Commands
 progress:
   total_phases: 8
   completed_phases: 0
   total_plans: 3
-  completed_plans: 1
-  percent: 33
+  completed_plans: 2
+  percent: 67
 ---
 
 # Project State
@@ -26,11 +26,11 @@ See: .planning/PROJECT.md (updated 2026-03-16)
 ## Current Position
 
 Phase: 1 of 8 (Foundation & Configuration)
-Plan: 1 of 3 in current phase
+Plan: 2 of 3 in current phase
 Status: Executing
-Last activity: 2026-03-16 — Completed 01-01 Project Init & Config System
+Last activity: 2026-03-16 — Completed 01-02 Plugin Structure & Slash Commands
 
-Progress: [███░░░░░░░] 33%
+Progress: [███████░░░] 67%
 
 ## Performance Metrics
 
@@ -51,6 +51,7 @@ Progress: [███░░░░░░░] 33%
 
 *Updated after each plan completion*
 | Phase 01 P01 | 3min | 2 tasks | 11 files |
+| Phase 01 P02 | 3min | 2 tasks | 12 files |
 
 ## Accumulated Context
 
@@ -64,6 +65,8 @@ Recent decisions affecting current work:
 - Roadmap revision: Documentation built incrementally with each phase instead of a separate Phase 9. DOCS-01/DOCS-03 in Phase 1, DOCS-04 in Phase 3, DOCS-02 in Phase 7. Every phase includes a documentation success criterion.
 - [Phase 01]: Used zod safeParse for all validation to return structured errors without throwing
 - [Phase 01]: loadConfig returns discriminated union for type-safe error handling
+- [Phase 01]: Plugin skills in root skills/ dir for defence-prep: namespace; OpenCode copies in .claude/skills/ with hyphenated names
+- [Phase 01]: Setup skill uses AskUserQuestion inline (no context:fork) for conversational guided setup flow
 
 ### Pending Todos
 
@@ -75,6 +78,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T12:59:24.417Z
-Stopped at: Completed 01-01-PLAN.md
+Last session: 2026-03-16T13:06:16.041Z
+Stopped at: Completed 01-02-PLAN.md
 Resume file: None

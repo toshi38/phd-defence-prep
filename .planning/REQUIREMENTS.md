@@ -13,8 +13,8 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **CONF-02**: User can specify thesis file path and format in config
 - [x] **CONF-03**: User can optionally provide PubMed API credentials in config
 - [x] **CONF-04**: Config schema is validated with clear error messages for invalid entries
-- [ ] **CONF-05**: Guided setup agent walks non-technical users through config creation via conversational Q&A
-- [ ] **CONF-06**: System creates and manages `.defence/` output directory structure
+- [x] **CONF-05**: Guided setup agent walks non-technical users through config creation via conversational Q&A
+- [x] **CONF-06**: System creates and manages `.defence/` output directory structure
 
 ### Thesis Parsing
 
@@ -81,9 +81,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Compatibility
 
-- [ ] **COMP-01**: System works in Claude Code CLI environment
-- [ ] **COMP-02**: System works in Open Code CLI environment
-- [ ] **COMP-03**: All user interactions are via skills/slash commands (`/prepare`, `/mock-defence`, `/setup`, `/status`)
+- [x] **COMP-01**: System works in Claude Code CLI environment
+- [x] **COMP-02**: System works in Open Code CLI environment
+- [x] **COMP-03**: All user interactions are via skills/slash commands (`/prepare`, `/mock-defence`, `/setup`, `/status`)
 
 ## v2 Requirements
 
@@ -126,11 +126,11 @@ Which phases cover which requirements. Updated during roadmap creation.
 | CONF-02 | Phase 1: Foundation & Configuration | Complete |
 | CONF-03 | Phase 1: Foundation & Configuration | Complete |
 | CONF-04 | Phase 1: Foundation & Configuration | Complete |
-| CONF-05 | Phase 1: Foundation & Configuration | Pending |
-| CONF-06 | Phase 1: Foundation & Configuration | Pending |
-| COMP-01 | Phase 1: Foundation & Configuration | Pending |
-| COMP-02 | Phase 1: Foundation & Configuration | Pending |
-| COMP-03 | Phase 1: Foundation & Configuration | Pending |
+| CONF-05 | Phase 1: Foundation & Configuration | Complete |
+| CONF-06 | Phase 1: Foundation & Configuration | Complete |
+| COMP-01 | Phase 1: Foundation & Configuration | Complete |
+| COMP-02 | Phase 1: Foundation & Configuration | Complete |
+| COMP-03 | Phase 1: Foundation & Configuration | Complete |
 | DOCS-01 | Phase 1: Foundation & Configuration | Pending |
 | DOCS-03 | Phase 1: Foundation & Configuration | Pending |
 | THES-01 | Phase 2: Thesis Parsing | Pending |
