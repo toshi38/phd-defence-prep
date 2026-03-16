@@ -32,8 +32,8 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **OPPO-04**: System retrieves opponent's public profile from ORCID
 - [ ] **OPPO-05**: System extracts opponent's research themes and focus areas from publications
 - [ ] **OPPO-06**: System identifies opponent's preferred methodologies from their papers
-- [ ] **OPPO-07**: System detects opponent publications relevant to thesis that are NOT cited in the thesis
-- [ ] **OPPO-08**: System deduplicates publications found across multiple sources
+- [x] **OPPO-07**: System detects opponent publications relevant to thesis that are NOT cited in the thesis
+- [x] **OPPO-08**: System deduplicates publications found across multiple sources
 
 ### Thesis Analysis
 
@@ -144,8 +144,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | OPPO-04 | Phase 3: Opponent Research | Pending |
 | OPPO-05 | Phase 3: Opponent Research | Pending |
 | OPPO-06 | Phase 3: Opponent Research | Pending |
-| OPPO-07 | Phase 3: Opponent Research | Pending |
-| OPPO-08 | Phase 3: Opponent Research | Pending |
+| OPPO-07 | Phase 3: Opponent Research | Complete |
+| OPPO-08 | Phase 3: Opponent Research | Complete |
 | DOCS-04 | Phase 3: Opponent Research | Pending |
 | ANAL-01 | Phase 4: Thesis Analysis | Pending |
 | ANAL-02 | Phase 4: Thesis Analysis | Pending |

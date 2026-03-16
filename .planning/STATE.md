@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: completed
-stopped_at: Phase 3 context gathered
-last_updated: "2026-03-16T19:17:30.061Z"
-last_activity: 2026-03-16 — Completed 02-03 Chunker, Writer, Parser Pipeline (Phase 2 complete)
+status: in_progress
+stopped_at: "Completed 03-01 Opponent Types and Core Algorithms"
+last_updated: "2026-03-16T19:47:08Z"
+last_activity: 2026-03-16 — Completed 03-01 Opponent Types and Core Algorithms
 progress:
   total_phases: 8
   completed_phases: 2
-  total_plans: 6
-  completed_plans: 6
-  percent: 25
+  total_plans: 9
+  completed_plans: 7
+  percent: 29
 ---
 
 # Project State
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-16)
 
 **Core value:** Predict the opponent's most likely questions by mapping the intersection between their research expertise and the candidate's thesis
-**Current focus:** Phase 2: Thesis Parsing (complete)
+**Current focus:** Phase 3: Opponent Research (in progress)
 
 ## Current Position
 
-Phase: 2 of 8 (Thesis Parsing)
-Plan: 3 of 3 in current phase
-Status: Phase Complete
-Last activity: 2026-03-16 — Completed 02-03 Chunker, Writer, Parser Pipeline (Phase 2 complete)
+Phase: 3 of 8 (Opponent Research)
+Plan: 1 of 3 in current phase
+Status: Plan 03-01 Complete
+Last activity: 2026-03-16 — Completed 03-01 Opponent Types and Core Algorithms
 
-Progress: [███░░░░░░░] 25%
+Progress: [███░░░░░░░] 29%
 
 ## Performance Metrics
 
@@ -56,6 +56,7 @@ Progress: [███░░░░░░░] 25%
 | Phase 02 P01 | 4min | 2 tasks | 7 files |
 | Phase 02 P02 | 8min | 2 tasks | 12 files |
 | Phase 02 P03 | 15min | 2 tasks | 7 files |
+| Phase 03 P01 | 4min | 2 tasks | 5 files |
 
 ## Accumulated Context
 
@@ -78,6 +79,9 @@ Recent decisions affecting current work:
 - [Phase 02]: Format detection: config format overrides file extension; v2 guidance for LaTeX/Word
 - [Phase 02]: Pipeline orchestration: config -> detect -> parse -> chunk -> write -> status update
 - [Phase 02]: Section filename convention: padded number prefix with title slug (02-01-literature-review.md)
+- [Phase 03]: Jaccard word-token similarity at 0.85 threshold for fuzzy title matching
+- [Phase 03]: Two-stage dedup: DOI exact match first, then fuzzy title+author+year for non-DOI pubs
+- [Phase 03]: Three-stage citation detection: DOI, PMID, then fuzzy match against raw reference strings
 
 ### Pending Todos
 
@@ -89,6 +93,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T19:17:30.060Z
-Stopped at: Phase 3 context gathered
-Resume file: .planning/phases/03-opponent-research/03-CONTEXT.md
+Last session: 2026-03-16T19:47:08Z
+Stopped at: Completed 03-01 Opponent Types and Core Algorithms
+Resume file: .planning/phases/03-opponent-research/03-01-SUMMARY.md
