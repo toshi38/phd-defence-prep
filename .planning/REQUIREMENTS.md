@@ -122,13 +122,60 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| *(populated during roadmap creation)* | | |
+| CONF-01 | Phase 1: Foundation & Configuration | Pending |
+| CONF-02 | Phase 1: Foundation & Configuration | Pending |
+| CONF-03 | Phase 1: Foundation & Configuration | Pending |
+| CONF-04 | Phase 1: Foundation & Configuration | Pending |
+| CONF-05 | Phase 1: Foundation & Configuration | Pending |
+| CONF-06 | Phase 1: Foundation & Configuration | Pending |
+| COMP-01 | Phase 1: Foundation & Configuration | Pending |
+| COMP-02 | Phase 1: Foundation & Configuration | Pending |
+| COMP-03 | Phase 1: Foundation & Configuration | Pending |
+| DOCS-01 | Phase 1: Foundation & Configuration | Pending |
+| DOCS-03 | Phase 1: Foundation & Configuration | Pending |
+| THES-01 | Phase 2: Thesis Parsing | Pending |
+| THES-02 | Phase 2: Thesis Parsing | Pending |
+| THES-03 | Phase 2: Thesis Parsing | Pending |
+| THES-04 | Phase 2: Thesis Parsing | Pending |
+| THES-05 | Phase 2: Thesis Parsing | Pending |
+| OPPO-01 | Phase 3: Opponent Research | Pending |
+| OPPO-02 | Phase 3: Opponent Research | Pending |
+| OPPO-03 | Phase 3: Opponent Research | Pending |
+| OPPO-04 | Phase 3: Opponent Research | Pending |
+| OPPO-05 | Phase 3: Opponent Research | Pending |
+| OPPO-06 | Phase 3: Opponent Research | Pending |
+| OPPO-07 | Phase 3: Opponent Research | Pending |
+| OPPO-08 | Phase 3: Opponent Research | Pending |
+| DOCS-04 | Phase 3: Opponent Research | Pending |
+| ANAL-01 | Phase 4: Thesis Analysis | Pending |
+| ANAL-02 | Phase 4: Thesis Analysis | Pending |
+| ANAL-03 | Phase 4: Thesis Analysis | Pending |
+| ANAL-04 | Phase 4: Thesis Analysis | Pending |
+| QUES-01 | Phase 5: Question Prediction | Pending |
+| QUES-02 | Phase 5: Question Prediction | Pending |
+| QUES-03 | Phase 5: Question Prediction | Pending |
+| QUES-04 | Phase 5: Question Prediction | Pending |
+| QUES-05 | Phase 5: Question Prediction | Pending |
+| ORCH-01 | Phase 6: Orchestration Pipeline | Pending |
+| ORCH-02 | Phase 6: Orchestration Pipeline | Pending |
+| ORCH-03 | Phase 6: Orchestration Pipeline | Pending |
+| ORCH-04 | Phase 6: Orchestration Pipeline | Pending |
+| MOCK-01 | Phase 7: Mock Defence | Pending |
+| MOCK-02 | Phase 7: Mock Defence | Pending |
+| MOCK-03 | Phase 7: Mock Defence | Pending |
+| MOCK-04 | Phase 7: Mock Defence | Pending |
+| MOCK-05 | Phase 7: Mock Defence | Pending |
+| MOCK-06 | Phase 7: Mock Defence | Pending |
+| DOCS-02 | Phase 7: Mock Defence | Pending |
+| DYNA-01 | Phase 8: Dynamic Agents | Pending |
+| DYNA-02 | Phase 8: Dynamic Agents | Pending |
+| DYNA-03 | Phase 8: Dynamic Agents | Pending |
 
 **Coverage:**
-- v1 requirements: 39 total
-- Mapped to phases: 0
-- Unmapped: 39 ⚠️
+- v1 requirements: 48 total
+- Mapped to phases: 48
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-03-16*
-*Last updated: 2026-03-16 after initial definition*
+*Last updated: 2026-03-16 after roadmap revision (documentation distributed across phases)*
