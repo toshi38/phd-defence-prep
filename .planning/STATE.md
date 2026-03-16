@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: in_progress
-stopped_at: "Completed 03-02 ORCID Client, Profile Writer, and Barrel Exports"
-last_updated: "2026-03-16T19:54:27Z"
-last_activity: 2026-03-16 — Completed 03-02 ORCID Client, Profile Writer, and Barrel Exports
+status: completed
+stopped_at: Completed 03-03 MCP Config, Subagent, and README Documentation
+last_updated: "2026-03-16T20:02:28.162Z"
+last_activity: 2026-03-16 — Completed 03-03 MCP Config, Subagent, and README Documentation
 progress:
   total_phases: 8
-  completed_phases: 2
+  completed_phases: 3
   total_plans: 9
-  completed_plans: 8
-  percent: 33
+  completed_plans: 9
+  percent: 100
 ---
 
 # Project State
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-16)
 
 **Core value:** Predict the opponent's most likely questions by mapping the intersection between their research expertise and the candidate's thesis
-**Current focus:** Phase 3: Opponent Research (in progress)
+**Current focus:** Phase 3: Opponent Research (complete)
 
 ## Current Position
 
-Phase: 3 of 8 (Opponent Research)
-Plan: 2 of 3 in current phase
-Status: Plan 03-02 Complete
-Last activity: 2026-03-16 — Completed 03-02 ORCID Client, Profile Writer, and Barrel Exports
+Phase: 3 of 8 (Opponent Research) -- COMPLETE
+Plan: 3 of 3 in current phase
+Status: Phase 03 Complete
+Last activity: 2026-03-16 — Completed 03-03 MCP Config, Subagent, and README Documentation
 
-Progress: [████░░░░░░] 33%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
@@ -58,6 +58,7 @@ Progress: [████░░░░░░] 33%
 | Phase 02 P03 | 15min | 2 tasks | 7 files |
 | Phase 03 P01 | 4min | 2 tasks | 5 files |
 | Phase 03 P02 | 4min | 2 tasks | 6 files |
+| Phase 03 P03 | 3min | 2 tasks | 3 files |
 
 ## Accumulated Context
 
@@ -86,6 +87,8 @@ Recent decisions affecting current work:
 - [Phase 03]: ORCID v3.0 public API via direct fetch (no auth, no MCP needed)
 - [Phase 03]: Profile writer follows Phase 2 dual-output pattern: JSON canonical + markdown for humans
 - [Phase 03]: Barrel exports provide single import point for entire opponent module
+- [Phase 03]: MCP env vars use ${VAR} syntax for shell environment variable passthrough in .mcp.json
+- [Phase 03]: Subagent discovers MCP tools at runtime and adapts to what is available (graceful degradation)
 
 ### Pending Todos
 
@@ -97,6 +100,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T19:54:27Z
-Stopped at: Completed 03-02 ORCID Client, Profile Writer, and Barrel Exports
-Resume file: .planning/phases/03-opponent-research/03-02-SUMMARY.md
+Last session: 2026-03-16T20:02:28.160Z
+Stopped at: Completed 03-03 MCP Config, Subagent, and README Documentation
+Resume file: None

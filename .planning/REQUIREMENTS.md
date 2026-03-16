@@ -26,9 +26,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Opponent Research
 
-- [ ] **OPPO-01**: System retrieves opponent's publications from PubMed via MCP server (when credentials provided)
-- [ ] **OPPO-02**: System retrieves opponent's publications from Semantic Scholar / OpenAlex
-- [ ] **OPPO-03**: System retrieves opponent's preprints from arXiv
+- [x] **OPPO-01**: System retrieves opponent's publications from PubMed via MCP server (when credentials provided)
+- [x] **OPPO-02**: System retrieves opponent's publications from Semantic Scholar / OpenAlex
+- [x] **OPPO-03**: System retrieves opponent's preprints from arXiv
 - [x] **OPPO-04**: System retrieves opponent's public profile from ORCID
 - [x] **OPPO-05**: System extracts opponent's research themes and focus areas from publications
 - [x] **OPPO-06**: System identifies opponent's preferred methodologies from their papers
@@ -77,7 +77,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [x] **DOCS-01**: README includes clear step-by-step setup instructions for new users
 - [ ] **DOCS-02**: README documents every user-facing action (how to configure, how to run prep, how to do mock defence, how to check status)
 - [x] **DOCS-03**: README includes example config files with inline comments
-- [ ] **DOCS-04**: README documents how to add optional MCP servers (PubMed credentials, field-specific sources)
+- [x] **DOCS-04**: README documents how to add optional MCP servers (PubMed credentials, field-specific sources)
 
 ### Compatibility
 
@@ -138,15 +138,15 @@ Which phases cover which requirements. Updated during roadmap creation.
 | THES-03 | Phase 2: Thesis Parsing | Complete |
 | THES-04 | Phase 2: Thesis Parsing | Complete |
 | THES-05 | Phase 2: Thesis Parsing | Complete |
-| OPPO-01 | Phase 3: Opponent Research | Pending |
-| OPPO-02 | Phase 3: Opponent Research | Pending |
-| OPPO-03 | Phase 3: Opponent Research | Pending |
+| OPPO-01 | Phase 3: Opponent Research | Complete |
+| OPPO-02 | Phase 3: Opponent Research | Complete |
+| OPPO-03 | Phase 3: Opponent Research | Complete |
 | OPPO-04 | Phase 3: Opponent Research | Complete |
 | OPPO-05 | Phase 3: Opponent Research | Complete |
 | OPPO-06 | Phase 3: Opponent Research | Complete |
 | OPPO-07 | Phase 3: Opponent Research | Complete |
 | OPPO-08 | Phase 3: Opponent Research | Complete |
-| DOCS-04 | Phase 3: Opponent Research | Pending |
+| DOCS-04 | Phase 3: Opponent Research | Complete |
 | ANAL-01 | Phase 4: Thesis Analysis | Pending |
 | ANAL-02 | Phase 4: Thesis Analysis | Pending |
 | ANAL-03 | Phase 4: Thesis Analysis | Pending |
