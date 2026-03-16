@@ -74,9 +74,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Documentation
 
-- [ ] **DOCS-01**: README includes clear step-by-step setup instructions for new users
+- [x] **DOCS-01**: README includes clear step-by-step setup instructions for new users
 - [ ] **DOCS-02**: README documents every user-facing action (how to configure, how to run prep, how to do mock defence, how to check status)
-- [ ] **DOCS-03**: README includes example config files with inline comments
+- [x] **DOCS-03**: README includes example config files with inline comments
 - [ ] **DOCS-04**: README documents how to add optional MCP servers (PubMed credentials, field-specific sources)
 
 ### Compatibility
@@ -131,8 +131,8 @@ Which phases cover which requirements. Updated during roadmap creation.
 | COMP-01 | Phase 1: Foundation & Configuration | Complete |
 | COMP-02 | Phase 1: Foundation & Configuration | Complete |
 | COMP-03 | Phase 1: Foundation & Configuration | Complete |
-| DOCS-01 | Phase 1: Foundation & Configuration | Pending |
-| DOCS-03 | Phase 1: Foundation & Configuration | Pending |
+| DOCS-01 | Phase 1: Foundation & Configuration | Complete |
+| DOCS-03 | Phase 1: Foundation & Configuration | Complete |
 | THES-01 | Phase 2: Thesis Parsing | Pending |
 | THES-02 | Phase 2: Thesis Parsing | Pending |
 | THES-03 | Phase 2: Thesis Parsing | Pending |

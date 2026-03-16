@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: executing
-stopped_at: Completed 01-02-PLAN.md
-last_updated: "2026-03-16T13:06:16.043Z"
-last_activity: 2026-03-16 — Completed 01-02 Plugin Structure & Slash Commands
+status: phase-complete
+stopped_at: Completed 01-03-PLAN.md
+last_updated: "2026-03-16T13:10:00Z"
+last_activity: 2026-03-16 — Completed 01-03 README & Example Config (Phase 1 complete)
 progress:
   total_phases: 8
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 3
-  completed_plans: 2
-  percent: 67
+  completed_plans: 3
+  percent: 100
 ---
 
 # Project State
@@ -26,11 +26,11 @@ See: .planning/PROJECT.md (updated 2026-03-16)
 ## Current Position
 
 Phase: 1 of 8 (Foundation & Configuration)
-Plan: 2 of 3 in current phase
-Status: Executing
-Last activity: 2026-03-16 — Completed 01-02 Plugin Structure & Slash Commands
+Plan: 3 of 3 in current phase
+Status: Phase Complete
+Last activity: 2026-03-16 — Completed 01-03 README & Example Config (Phase 1 complete)
 
-Progress: [███████░░░] 67%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
@@ -52,6 +52,7 @@ Progress: [███████░░░] 67%
 *Updated after each plan completion*
 | Phase 01 P01 | 3min | 2 tasks | 11 files |
 | Phase 01 P02 | 3min | 2 tasks | 12 files |
+| Phase 01 P03 | 2min | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -67,6 +68,8 @@ Recent decisions affecting current work:
 - [Phase 01]: loadConfig returns discriminated union for type-safe error handling
 - [Phase 01]: Plugin skills in root skills/ dir for defence-prep: namespace; OpenCode copies in .claude/skills/ with hyphenated names
 - [Phase 01]: Setup skill uses AskUserQuestion inline (no context:fork) for conversational guided setup flow
+- [Phase 01]: README documents both Claude Code (--plugin-dir) and OpenCode (hyphenated commands) usage patterns
+- [Phase 01]: Example config uses commented-out optional fields to show all possibilities without cluttering required setup
 
 ### Pending Todos
 
@@ -78,6 +81,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T13:06:16.041Z
-Stopped at: Completed 01-02-PLAN.md
+Last session: 2026-03-16T13:10:00Z
+Stopped at: Completed 01-03-PLAN.md (Phase 1 complete)
 Resume file: None

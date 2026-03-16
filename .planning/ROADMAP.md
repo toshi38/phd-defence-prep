@@ -12,7 +12,7 @@ This roadmap delivers a multi-agent system that predicts an opponent's most like
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation & Configuration** - Project structure, config system with guided setup, compatibility scaffolding, and initial documentation (setup instructions, example configs)
+- [x] **Phase 1: Foundation & Configuration** - Project structure, config system with guided setup, compatibility scaffolding, and initial documentation (setup instructions, example configs) (completed 2026-03-16)
 - [ ] **Phase 2: Thesis Parsing** - Parse PDF and markdown theses into section-level chunks for downstream analysis
 - [ ] **Phase 3: Opponent Research** - Retrieve and synthesize opponent's publications, themes, and methodologies from academic APIs, with MCP server documentation
 - [ ] **Phase 4: Thesis Analysis** - Four parallel analysis agents identify methodology gaps, literature gaps, logical weaknesses, and opponent-thesis overlap
@@ -159,7 +159,7 @@ Phases execute in numeric order. Phases 2 and 3 can run in parallel (both depend
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Configuration | 0/3 | Planning complete | - |
+| 1. Foundation & Configuration | 3/3 | Complete   | 2026-03-16 |
 | 2. Thesis Parsing | 0/2 | Not started | - |
 | 3. Opponent Research | 0/3 | Not started | - |
 | 4. Thesis Analysis | 0/2 | Not started | - |
