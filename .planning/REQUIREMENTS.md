@@ -37,10 +37,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Thesis Analysis
 
-- [ ] **ANAL-01**: Methodology critique agent identifies statistical issues, missing controls, sample size concerns, and design gaps
-- [ ] **ANAL-02**: Literature gap agent identifies important uncited papers, outdated references, and missing opponent citations
-- [ ] **ANAL-03**: Logical weakness agent identifies unsupported claims, weak conclusions, and assumption gaps
-- [ ] **ANAL-04**: Overlap mapping agent maps opponent's research themes against thesis chapters to identify intersection areas
+- [x] **ANAL-01**: Methodology critique agent identifies statistical issues, missing controls, sample size concerns, and design gaps
+- [x] **ANAL-02**: Literature gap agent identifies important uncited papers, outdated references, and missing opponent citations
+- [x] **ANAL-03**: Logical weakness agent identifies unsupported claims, weak conclusions, and assumption gaps
+- [x] **ANAL-04**: Overlap mapping agent maps opponent's research themes against thesis chapters to identify intersection areas
 
 ### Question Prediction
 
@@ -147,10 +147,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | OPPO-07 | Phase 3: Opponent Research | Complete |
 | OPPO-08 | Phase 3: Opponent Research | Complete |
 | DOCS-04 | Phase 3: Opponent Research | Complete |
-| ANAL-01 | Phase 4: Thesis Analysis | Pending |
-| ANAL-02 | Phase 4: Thesis Analysis | Pending |
-| ANAL-03 | Phase 4: Thesis Analysis | Pending |
-| ANAL-04 | Phase 4: Thesis Analysis | Pending |
+| ANAL-01 | Phase 4: Thesis Analysis | Complete |
+| ANAL-02 | Phase 4: Thesis Analysis | Complete |
+| ANAL-03 | Phase 4: Thesis Analysis | Complete |
+| ANAL-04 | Phase 4: Thesis Analysis | Complete |
 | QUES-01 | Phase 5: Question Prediction | Pending |
 | QUES-02 | Phase 5: Question Prediction | Pending |
 | QUES-03 | Phase 5: Question Prediction | Pending |
