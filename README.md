@@ -139,6 +139,44 @@ The system creates a `.defence/` directory in the project root (gitignored by de
 
 To track output in git, remove `.defence/` from `.gitignore`.
 
+## Thesis Parsing
+
+The system parses your thesis into section-level chunks for analysis.
+
+### Supported Formats
+
+| Format | Extensions | Status |
+|--------|-----------|--------|
+| PDF | `.pdf` | Supported |
+| Markdown | `.md`, `.markdown` | Supported |
+| LaTeX | `.tex` | Coming in v2 |
+| Word | `.docx` | Coming in v2 |
+
+Format is auto-detected from the file extension. You can also set `thesis.format` explicitly in your config.
+
+### What Gets Parsed
+
+- **Section structure** -- chapters, sections, and sub-sections are detected and organized hierarchically
+- **Tables** -- converted to markdown format for analysis
+- **Footnotes** -- preserved and linked to their sections
+- **Images** (PDF only) -- extracted as PNG files for multimodal analysis
+- **References** -- extracted into a separate file for literature gap analysis
+
+### Parsed Output
+
+After parsing, find your structured thesis in `.defence/thesis/`:
+
+| File | Description |
+|------|-------------|
+| `thesis.json` | Complete parsed structure (canonical data for agents) |
+| `thesis-structure.md` | Table of contents with section hierarchy |
+| `references.json` | Extracted bibliography entries |
+| `references.md` | Human-readable reference list |
+| `01-introduction.md` | Individual section files for human review |
+| `images/` | Extracted figures (PDF only) |
+
+The system will update `.defence/status.json` with `thesis_parsed: true` when parsing completes successfully.
+
 ## API Keys (Optional)
 
 The system works without API keys using free, unauthenticated academic APIs. For better results, you can optionally add:
