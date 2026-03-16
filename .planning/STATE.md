@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: in_progress
-stopped_at: "Completed 03-01 Opponent Types and Core Algorithms"
-last_updated: "2026-03-16T19:47:08Z"
-last_activity: 2026-03-16 — Completed 03-01 Opponent Types and Core Algorithms
+stopped_at: "Completed 03-02 ORCID Client, Profile Writer, and Barrel Exports"
+last_updated: "2026-03-16T19:54:27Z"
+last_activity: 2026-03-16 — Completed 03-02 ORCID Client, Profile Writer, and Barrel Exports
 progress:
   total_phases: 8
   completed_phases: 2
   total_plans: 9
-  completed_plans: 7
-  percent: 29
+  completed_plans: 8
+  percent: 33
 ---
 
 # Project State
@@ -26,11 +26,11 @@ See: .planning/PROJECT.md (updated 2026-03-16)
 ## Current Position
 
 Phase: 3 of 8 (Opponent Research)
-Plan: 1 of 3 in current phase
-Status: Plan 03-01 Complete
-Last activity: 2026-03-16 — Completed 03-01 Opponent Types and Core Algorithms
+Plan: 2 of 3 in current phase
+Status: Plan 03-02 Complete
+Last activity: 2026-03-16 — Completed 03-02 ORCID Client, Profile Writer, and Barrel Exports
 
-Progress: [███░░░░░░░] 29%
+Progress: [████░░░░░░] 33%
 
 ## Performance Metrics
 
@@ -57,6 +57,7 @@ Progress: [███░░░░░░░] 29%
 | Phase 02 P02 | 8min | 2 tasks | 12 files |
 | Phase 02 P03 | 15min | 2 tasks | 7 files |
 | Phase 03 P01 | 4min | 2 tasks | 5 files |
+| Phase 03 P02 | 4min | 2 tasks | 6 files |
 
 ## Accumulated Context
 
@@ -82,6 +83,9 @@ Recent decisions affecting current work:
 - [Phase 03]: Jaccard word-token similarity at 0.85 threshold for fuzzy title matching
 - [Phase 03]: Two-stage dedup: DOI exact match first, then fuzzy title+author+year for non-DOI pubs
 - [Phase 03]: Three-stage citation detection: DOI, PMID, then fuzzy match against raw reference strings
+- [Phase 03]: ORCID v3.0 public API via direct fetch (no auth, no MCP needed)
+- [Phase 03]: Profile writer follows Phase 2 dual-output pattern: JSON canonical + markdown for humans
+- [Phase 03]: Barrel exports provide single import point for entire opponent module
 
 ### Pending Todos
 
@@ -93,6 +97,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T19:47:08Z
-Stopped at: Completed 03-01 Opponent Types and Core Algorithms
-Resume file: .planning/phases/03-opponent-research/03-01-SUMMARY.md
+Last session: 2026-03-16T19:54:27Z
+Stopped at: Completed 03-02 ORCID Client, Profile Writer, and Barrel Exports
+Resume file: .planning/phases/03-opponent-research/03-02-SUMMARY.md
