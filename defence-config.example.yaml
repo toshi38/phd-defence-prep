@@ -1,0 +1,39 @@
+# defence-config.yaml
+# PhD Defence Preparation Configuration
+#
+# This file configures your defence preparation. Required fields are marked.
+# Create this file by running /defence-prep:setup for a guided experience,
+# or copy this example and fill in your details.
+
+# Your thesis information
+thesis:
+  path: ./thesis.pdf              # REQUIRED: Path to your thesis file (relative to project root)
+  # format: pdf                   # Optional: auto-detected from extension. Values: pdf, markdown, latex, docx
+  # title: "My PhD Thesis Title"  # Optional: extracted from thesis if not provided
+  # field: "Biomedical Science"   # Optional: helps tailor analysis to your discipline
+
+# Your defence opponents/examiners
+opponents:
+  - name: "Prof. Jane Smith"       # REQUIRED: opponent's full name
+    role: primary                  # REQUIRED on at least one: primary = deep research, secondary = lighter
+    # institution: "University of Oxford"           # Optional: helps narrow research
+    # orcid: "0000-0002-1234-5678"                  # Optional: ORCID identifier (format: XXXX-XXXX-XXXX-XXXX)
+    # links:                                        # Optional: known profile URLs
+    #   - "https://scholar.google.com/citations?user=..."
+    #   - "https://www.university.edu/~jsmith"
+    # known_papers:                                 # Optional: specific papers you know they'll reference
+    #   - "DOI:10.1234/example.2024.001"
+    #   - "Title of a known paper"
+
+  # Uncomment and fill in to add more examiners:
+  # - name: "Dr. John Doe"
+  #   role: secondary              # secondary opponents get lighter research treatment
+  #   institution: "MIT"
+
+# Optional: API credentials for enhanced research
+# These are NOT required -- the system works without them, just with fewer data sources.
+# api_keys:
+#   ncbi_api_key: "your-ncbi-key"                   # For PubMed searches. Get one free at:
+#                                                    # https://ncbiinsights.ncbi.nlm.nih.gov/2017/11/02/new-api-keys-for-the-e-utilities/
+#   semantic_scholar_api_key: "your-s2-key"          # For broader academic search. Get one free at:
+#                                                    # https://www.semanticscholar.org/product/api
