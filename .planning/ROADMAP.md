@@ -68,12 +68,12 @@ Plans:
   3. System identifies opponent publications relevant to the thesis that are NOT cited in the thesis
   4. System deduplicates publications found across multiple sources into a single clean list
   5. README documents how to add optional MCP servers including PubMed credentials and field-specific data sources
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 03-01: TBD
-- [ ] 03-02: TBD
-- [ ] 03-03: TBD
+- [ ] 03-01-PLAN.md — Types contract, publication deduplication (DOI + fuzzy title matching), and thesis reference matching for uncited paper detection
+- [ ] 03-02-PLAN.md — ORCID public API client, opponent profile writer (markdown + JSON dual output), slug utility, and barrel exports
+- [ ] 03-03-PLAN.md — MCP server configuration (.mcp.json), opponent researcher subagent prompt, and README MCP documentation section
 
 ### Phase 4: Thesis Analysis
 **Goal**: Users receive structured critiques of their thesis from four complementary analytical perspectives, highlighting areas an opponent would probe
