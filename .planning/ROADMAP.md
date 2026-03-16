@@ -34,12 +34,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   4. System works in both Claude Code and Open Code CLI environments
   5. All user interactions are available via slash commands (`/prepare`, `/mock-defence`, `/setup`, `/status`)
   6. README includes step-by-step setup instructions and example config files with inline comments that a first-time user can follow
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 01-01: TBD
-- [ ] 01-02: TBD
-- [ ] 01-03: TBD
+- [ ] 01-01-PLAN.md — Project initialization, config schema (zod), YAML loader, defaults, and test suite
+- [ ] 01-02-PLAN.md — Claude Code plugin structure, all 5 slash commands, OpenCode compatibility skills, CLAUDE.md
+- [ ] 01-03-PLAN.md — README with setup instructions and annotated example config file
 
 ### Phase 2: Thesis Parsing
 **Goal**: Users can feed their thesis (PDF or markdown) into the system and get structured, section-level content ready for analysis
@@ -159,7 +159,7 @@ Phases execute in numeric order. Phases 2 and 3 can run in parallel (both depend
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Configuration | 0/3 | Not started | - |
+| 1. Foundation & Configuration | 0/3 | Planning complete | - |
 | 2. Thesis Parsing | 0/2 | Not started | - |
 | 3. Opponent Research | 0/3 | Not started | - |
 | 4. Thesis Analysis | 0/2 | Not started | - |
