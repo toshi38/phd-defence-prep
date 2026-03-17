@@ -9,7 +9,7 @@ A multi-agent system for [Claude Code](https://code.claude.com/) and [OpenCode](
 3. **Analyze** -- Your thesis is analyzed for methodology, literature gaps, logical vulnerabilities, and overlap with opponent research
 4. **Prepare** -- Predicted questions are generated with suggested responses and preparation materials
 
-> Step 4 (predicted questions) is coming in a future phase. Steps 1-3 are available now.
+> Steps 1-4 are available now. Step 5 (mock defence) is coming in a future phase.
 
 ## Getting Started
 
@@ -289,6 +289,42 @@ For example, the methodology analysis produces `methodology-analysis.json` and `
 - High-risk areas in the overlap matrix are where preparation time should be concentrated
 
 Analysis agents are invoked by the preparation pipeline (`/defence-prep:prepare`). They can also be run individually for focused analysis.
+
+## Question Prediction
+
+After thesis analysis, the system synthesizes all upstream data to predict opponent-specific defence questions.
+
+**What it does:**
+- Reads thesis content, opponent profile, and all four analysis outputs
+- Generates 15-30 predicted questions specific to the intersection of your thesis and the opponent's expertise
+- Categorizes questions by type: methodology, literature, contribution, limitations, future work
+- Prioritizes questions by likelihood (very likely, likely, possible) based on overlap strength and weakness severity
+- Produces preparation guidance for each question (key points, evidence to reference, traps to avoid)
+- Generates a separate suggested responses document for when you get stuck
+
+**Agent:**
+
+| Agent | Input | Output |
+|-------|-------|--------|
+| `question-predictor` | thesis.json, opponent profile, 4 analysis JSONs | Predicted questions + suggested responses |
+
+**Prerequisites:** Thesis must be parsed, opponent must be researched, and all four analyses must be complete.
+
+**Output files:**
+
+| File | Purpose |
+|------|---------|
+| `.defence/analysis/questions/predicted-questions.json` | Canonical questions data (for downstream agents) |
+| `.defence/analysis/questions/predicted-questions.md` | Human-readable questions with preparation guidance |
+| `.defence/analysis/questions/suggested-responses.json` | Canonical responses data |
+| `.defence/analysis/questions/suggested-responses.md` | Model answers (consult after self-preparation) |
+
+**How to use the output:**
+
+1. Start with `predicted-questions.md` -- review each question and its preparation guidance
+2. Practice answering each question yourself, using the key points and evidence references as guides
+3. Only consult `suggested-responses.md` after you have attempted your own answer
+4. Focus your preparation time on "very likely" questions first, then "likely," then "possible"
 
 ## Development
 
