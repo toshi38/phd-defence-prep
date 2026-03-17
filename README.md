@@ -9,7 +9,7 @@ A multi-agent system for [Claude Code](https://code.claude.com/) and [OpenCode](
 3. **Analyze** -- Your thesis is analyzed for methodology, literature gaps, logical vulnerabilities, and overlap with opponent research
 4. **Prepare** -- Predicted questions are generated with suggested responses and preparation materials
 
-> Steps 1-4 are available now. Step 5 (mock defence) is coming in a future phase.
+> Steps 1-4 are available now. Run `/defence-prep:prepare` to execute the full pipeline automatically. Step 5 (mock defence) is coming in a future phase.
 
 ## Getting Started
 
@@ -97,7 +97,7 @@ See `defence-config.example.yaml` for a fully annotated example with all fields 
 | `/defence-prep:setup` | Guided configuration setup | Available |
 | `/defence-prep:status` | Show config and pipeline status | Available |
 | `/defence-prep:validate` | Deep validation of config, files, and MCP servers | Available |
-| `/defence-prep:prepare` | Run the full preparation pipeline | Coming soon |
+| `/defence-prep:prepare` | Run the full preparation pipeline | Available |
 | `/defence-prep:mock-defence` | Start an interactive mock defence session | Coming soon |
 
 ## Using with OpenCode
@@ -325,6 +325,56 @@ After thesis analysis, the system synthesizes all upstream data to predict oppon
 2. Practice answering each question yourself, using the key points and evidence references as guides
 3. Only consult `suggested-responses.md` after you have attempted your own answer
 4. Focus your preparation time on "very likely" questions first, then "likely," then "possible"
+
+## Running the Preparation Pipeline
+
+The preparation pipeline coordinates all stages automatically. Run it with a single command:
+
+```
+/defence-prep:prepare
+```
+
+The pipeline executes these stages in order:
+
+1. **Config validation** -- Verifies your `defence-config.yaml` is valid
+2. **Thesis parsing** -- Parses your thesis into structured sections
+3. **Opponent research** -- Researches each opponent's publications and expertise
+4. **Analysis** -- Runs four parallel analyses (methodology, literature, logic, overlap)
+5. **Question prediction** -- Generates predicted questions with preparation materials
+
+### Incremental Execution
+
+The pipeline is incremental. It detects what has already been completed and only runs missing stages. You can safely run `/defence-prep:prepare` multiple times -- it will pick up where it left off.
+
+This is useful when:
+- A previous run was interrupted
+- You updated your config with a new opponent
+- You want to re-run after updating your thesis
+
+### Checking Status
+
+To see what has been completed without running anything:
+
+```
+/defence-prep:status
+```
+
+### Output Files
+
+After a complete pipeline run, your preparation materials are in `.defence/`:
+
+| File | Description |
+|------|-------------|
+| `thesis/thesis.json` | Parsed thesis structure (sections, metadata, references) |
+| `opponent/{name}/opponent-profile.json` | Opponent research profile with publications and themes |
+| `analysis/methodology/methodology-analysis.json` | Methodology critique findings |
+| `analysis/literature/literature-analysis.json` | Literature gap analysis |
+| `analysis/logic/logic-analysis.json` | Logical weakness analysis |
+| `analysis/overlap/overlap-analysis.json` | Opponent-thesis overlap mapping |
+| `analysis/questions/predicted-questions.md` | Predicted questions with preparation guidance |
+| `analysis/questions/suggested-responses.md` | Model answers (consult when ready) |
+
+Each JSON file has a corresponding `.md` file for human-readable review.
 
 ## Development
 
