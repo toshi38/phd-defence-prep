@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: completed
-stopped_at: Completed 04-02 Analysis Subagent Prompts and README Documentation
-last_updated: "2026-03-16T21:39:15.898Z"
-last_activity: 2026-03-16 — Completed 04-02 Analysis Subagent Prompts and README Documentation
+status: in-progress
+stopped_at: Completed 05-01 Question Prediction Types and Writer
+last_updated: "2026-03-17T05:26:38Z"
+last_activity: 2026-03-17 — Completed 05-01 Question Prediction Types and Writer
 progress:
   total_phases: 8
   completed_phases: 4
-  total_plans: 11
-  completed_plans: 11
-  percent: 100
+  total_plans: 13
+  completed_plans: 12
+  percent: 92
 ---
 
 # Project State
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-16)
 
 **Core value:** Predict the opponent's most likely questions by mapping the intersection between their research expertise and the candidate's thesis
-**Current focus:** Phase 4: Thesis Analysis (in progress)
+**Current focus:** Phase 5: Question Prediction (in progress)
 
 ## Current Position
 
-Phase: 4 of 8 (Thesis Analysis)
-Plan: 2 of 2 in current phase
-Status: Phase 04 Complete
-Last activity: 2026-03-16 — Completed 04-02 Analysis Subagent Prompts and README Documentation
+Phase: 5 of 8 (Question Prediction)
+Plan: 1 of 2 in current phase
+Status: Plan 05-01 Complete
+Last activity: 2026-03-17 — Completed 05-01 Question Prediction Types and Writer
 
-Progress: [██████████] 100%
+Progress: [█████████░] 92%
 
 ## Performance Metrics
 
@@ -61,6 +61,7 @@ Progress: [██████████] 100%
 | Phase 03 P03 | 3min | 2 tasks | 3 files |
 | Phase 04 P01 | 5min | 2 tasks | 9 files |
 | Phase 04 P02 | 4min | 2 tasks | 5 files |
+| Phase 05 P01 | 3min | 2 tasks | 5 files |
 
 ## Accumulated Context
 
@@ -97,6 +98,9 @@ Recent decisions affecting current work:
 - [Phase 04]: Analysis agents follow opponent-researcher.md prompt structure for ecosystem consistency
 - [Phase 04]: Literature agent transforms Phase 3 uncitedRelevantPapers first, then discovers new gaps
 - [Phase 04]: Overlap agent mandates "none" ratings in matrix to ensure meaningful discrimination
+- [Phase 05]: Writer accepts formatQuestionsMarkdown and formatResponsesMarkdown as callback parameters for testability
+- [Phase 05]: Questions grouped by likelihood (very_likely first) for prioritized preparation
+- [Phase 05]: Footer note in questions markdown references suggested-responses.md for spoiler-free flow
 
 ### Pending Todos
 
@@ -108,6 +112,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T21:33:00Z
-Stopped at: Completed 04-02 Analysis Subagent Prompts and README Documentation
+Last session: 2026-03-17T05:26:38Z
+Stopped at: Completed 05-01 Question Prediction Types and Writer
 Resume file: None

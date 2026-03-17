@@ -44,11 +44,11 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Question Prediction
 
-- [ ] **QUES-01**: System generates predicted questions that are specific to the thesis content and opponent's expertise (not generic)
-- [ ] **QUES-02**: Each predicted question is categorized (methodology, literature, contribution, limitations, future work)
-- [ ] **QUES-03**: Each predicted question includes preparation talking points (key points, evidence to reference, traps to avoid)
-- [ ] **QUES-04**: Suggested responses are generated in a separate document (spoiler-free prep)
-- [ ] **QUES-05**: Questions are prioritized by likelihood based on overlap strength and weakness severity
+- [x] **QUES-01**: System generates predicted questions that are specific to the thesis content and opponent's expertise (not generic)
+- [x] **QUES-02**: Each predicted question is categorized (methodology, literature, contribution, limitations, future work)
+- [x] **QUES-03**: Each predicted question includes preparation talking points (key points, evidence to reference, traps to avoid)
+- [x] **QUES-04**: Suggested responses are generated in a separate document (spoiler-free prep)
+- [x] **QUES-05**: Questions are prioritized by likelihood based on overlap strength and weakness severity
 
 ### Mock Defence
 
@@ -151,11 +151,11 @@ Which phases cover which requirements. Updated during roadmap creation.
 | ANAL-02 | Phase 4: Thesis Analysis | Complete |
 | ANAL-03 | Phase 4: Thesis Analysis | Complete |
 | ANAL-04 | Phase 4: Thesis Analysis | Complete |
-| QUES-01 | Phase 5: Question Prediction | Pending |
-| QUES-02 | Phase 5: Question Prediction | Pending |
-| QUES-03 | Phase 5: Question Prediction | Pending |
-| QUES-04 | Phase 5: Question Prediction | Pending |
-| QUES-05 | Phase 5: Question Prediction | Pending |
+| QUES-01 | Phase 5: Question Prediction | Complete |
+| QUES-02 | Phase 5: Question Prediction | Complete |
+| QUES-03 | Phase 5: Question Prediction | Complete |
+| QUES-04 | Phase 5: Question Prediction | Complete |
+| QUES-05 | Phase 5: Question Prediction | Complete |
 | ORCH-01 | Phase 6: Orchestration Pipeline | Pending |
 | ORCH-02 | Phase 6: Orchestration Pipeline | Pending |
 | ORCH-03 | Phase 6: Orchestration Pipeline | Pending |
