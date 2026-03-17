@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: completed
-stopped_at: Completed 05-02 Question Predictor Agent and README
-last_updated: "2026-03-17T07:59:04.059Z"
-last_activity: 2026-03-17 — Completed 05-02 Question Predictor Agent and README
+status: in-progress
+stopped_at: Completed 06-01-PLAN.md Pipeline Status Checker
+last_updated: "2026-03-17T08:37:10.875Z"
+last_activity: 2026-03-17 — Completed 06-01 Pipeline Status Checker
 progress:
   total_phases: 8
   completed_phases: 5
-  total_plans: 13
-  completed_plans: 13
-  percent: 100
+  total_plans: 15
+  completed_plans: 14
+  percent: 93
 ---
 
 # Project State
@@ -21,16 +21,16 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-16)
 
 **Core value:** Predict the opponent's most likely questions by mapping the intersection between their research expertise and the candidate's thesis
-**Current focus:** Phase 5: Question Prediction (complete)
+**Current focus:** Phase 6: Orchestration Pipeline
 
 ## Current Position
 
-Phase: 5 of 8 (Question Prediction) -- COMPLETE
-Plan: 2 of 2 in current phase
-Status: Phase 05 Complete
-Last activity: 2026-03-17 — Completed 05-02 Question Predictor Agent and README
+Phase: 6 of 8 (Orchestration Pipeline)
+Plan: 1 of 2 in current phase
+Status: 06-01 complete, 06-02 next
+Last activity: 2026-03-17 — Completed 06-01 Pipeline Status Checker
 
-Progress: [██████████] 100%
+Progress: [█████████░] 93%
 
 ## Performance Metrics
 
@@ -63,6 +63,7 @@ Progress: [██████████] 100%
 | Phase 04 P02 | 4min | 2 tasks | 5 files |
 | Phase 05 P01 | 3min | 2 tasks | 5 files |
 | Phase 05 P02 | 20min | 2 tasks | 2 files |
+| Phase 06 P01 | 2min | 1 tasks | 3 files |
 
 ## Accumulated Context
 
@@ -105,6 +106,8 @@ Recent decisions affecting current work:
 - [Phase 05]: Agent prompt follows methodology-analyst.md structure for ecosystem consistency (frontmatter, input, process, output, quality, errors, constraints, module reference)
 - [Phase 05]: Prioritization rubric uses three-level likelihood (very_likely, likely, possible) derived from overlap strength and finding severity
 - [Phase 05]: Agent reads thesis metadata only (not full content) to manage context window, since analysis findings already reference specific sections
+- [Phase 06]: File existence is the sole source of truth for stage completion -- status.json is not read by the pipeline status module (belt-and-suspenders)
+- [Phase 06]: Pipeline stages ordered in dependency order: thesis_parsing -> opponent_research -> analysis -> question_prediction for nextStage computation
 
 ### Pending Todos
 
@@ -116,6 +119,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-17T07:41:03.100Z
-Stopped at: Completed 05-02 Question Predictor Agent and README
+Last session: 2026-03-17T08:37:10.873Z
+Stopped at: Completed 06-01-PLAN.md Pipeline Status Checker
 Resume file: None
