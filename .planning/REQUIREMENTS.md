@@ -61,10 +61,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Orchestration
 
-- [ ] **ORCH-01**: Orchestrator agent coordinates all sub-agents and manages the full preparation pipeline
+- [x] **ORCH-01**: Orchestrator agent coordinates all sub-agents and manages the full preparation pipeline
 - [x] **ORCH-02**: Orchestrator detects what data is missing and fetches it on each run
 - [x] **ORCH-03**: System persists research results between runs (incremental, not from scratch)
-- [ ] **ORCH-04**: Orchestrator provides progress/status reporting during pipeline execution
+- [x] **ORCH-04**: Orchestrator provides progress/status reporting during pipeline execution
 
 ### Dynamic Agents
 
@@ -156,10 +156,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | QUES-03 | Phase 5: Question Prediction | Complete |
 | QUES-04 | Phase 5: Question Prediction | Complete |
 | QUES-05 | Phase 5: Question Prediction | Complete |
-| ORCH-01 | Phase 6: Orchestration Pipeline | Pending |
+| ORCH-01 | Phase 6: Orchestration Pipeline | Complete |
 | ORCH-02 | Phase 6: Orchestration Pipeline | Complete |
 | ORCH-03 | Phase 6: Orchestration Pipeline | Complete |
-| ORCH-04 | Phase 6: Orchestration Pipeline | Pending |
+| ORCH-04 | Phase 6: Orchestration Pipeline | Complete |
 | MOCK-01 | Phase 7: Mock Defence | Pending |
 | MOCK-02 | Phase 7: Mock Defence | Pending |
 | MOCK-03 | Phase 7: Mock Defence | Pending |
