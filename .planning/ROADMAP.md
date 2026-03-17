@@ -133,11 +133,11 @@ Plans:
   3. System generates follow-up questions when answers are incomplete or raise new threads, and calibrates questioning style to the opponent's research profile
   4. After the session, user receives a summary identifying strong areas, weak areas, and recommended study focus
   5. README documents every user-facing action (configure, run prep, mock defence, check status) with examples -- completing the full user guide
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 07-01: TBD
-- [ ] 07-02: TBD
+- [ ] 07-01-PLAN.md — Session types (zod schemas), session state management (create, find, save), output writers (transcript, summary, report card, progress), barrel exports, and tests
+- [ ] 07-02-PLAN.md — Mock defence skill prompt (Claude Code + OpenCode) with examiner persona, evaluation rubric, resume support, and README mock defence documentation
 
 ### Phase 8: Dynamic Agents
 **Goal**: System automatically creates specialized analysis agents tuned to the specific topics and methods discovered in the candidate's thesis
