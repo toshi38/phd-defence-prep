@@ -21,14 +21,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-16)
 
 **Core value:** Predict the opponent's most likely questions by mapping the intersection between their research expertise and the candidate's thesis
-**Current focus:** Phase 7: Mock Defence (next)
+**Current focus:** Phase 7: Mock Defence (in progress)
 
 ## Current Position
 
-Phase: 6 of 8 (Orchestration Pipeline) -- COMPLETE
-Plan: 2 of 2 in current phase (all complete)
-Status: Phase 6 complete, Phase 7 next
-Last activity: 2026-03-17 — Completed 06-02 Orchestrator Skill Prompts
+Phase: 7 of 8 (Mock Defence) -- IN PROGRESS
+Plan: 1 of 2 in current phase (07-01 complete)
+Status: Executing phase 7, plan 07-02 next
+Last activity: 2026-03-17 — Completed 07-01 Mock Defence Utility Layer
 
 Progress: [██████████] 100%
 
