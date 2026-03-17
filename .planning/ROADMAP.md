@@ -101,11 +101,11 @@ Plans:
   3. A separate suggested responses document exists that the candidate can choose to consult without spoiling their initial preparation
   4. Questions are prioritized by likelihood based on overlap strength and weakness severity
   5. README documents the question prediction output format and how to use the preparation materials
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 05-01: TBD
-- [ ] 05-02: TBD
+- [ ] 05-01-PLAN.md — Question prediction type schemas (zod), dual-document writer (questions + responses), markdown formatters, tests, and barrel exports
+- [ ] 05-02-PLAN.md — Question predictor subagent prompt and README question prediction documentation
 
 ### Phase 6: Orchestration Pipeline
 **Goal**: Users can run a single command that executes the entire preparation pipeline end-to-end, picking up where it left off between runs
