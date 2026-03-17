@@ -117,11 +117,11 @@ Plans:
   3. Research results and intermediate outputs persist between runs so the system builds incrementally
   4. User sees progress and status reporting during pipeline execution
   5. README documents how to run the preparation pipeline and check status
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 06-01: TBD
-- [ ] 06-02: TBD
+- [ ] 06-01-PLAN.md — Pipeline status checker module (readPipelineStatus, file-existence detection, dependency-order stage computation) with TDD
+- [ ] 06-02-PLAN.md — Orchestrator skill prompt (Claude Code + OpenCode) dispatching sub-agents in dependency order, and README pipeline documentation
 
 ### Phase 7: Mock Defence
 **Goal**: Users can practice their defence in an interactive session where the system acts as an examiner calibrated to the opponent's profile, completing user-facing action documentation
