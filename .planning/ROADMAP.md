@@ -148,10 +148,11 @@ Plans:
   2. System generates specialized sub-agent prompts tailored to discovered thesis topics that produce deeper, topic-specific critiques
   3. Base/template agents exist for common defence patterns (methodology, literature, theory) that serve as starting points for specialization
   4. README documents how dynamic agents work and how their output integrates with the analysis
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 08-01: TBD
+- [ ] 08-01-PLAN.md — Dynamic agent TypeScript module: zod schemas (DynamicTopic, DynamicFinding, DynamicAnalysis), topic detector, template-based prompt generator, output writer, three base templates, barrel exports, and tests
+- [ ] 08-02-PLAN.md — Dynamic agent coordinator prompt (detect-generate-execute cycle via context:fork) and README dynamic agents documentation
 
 ## Progress
 
@@ -167,4 +168,4 @@ Phases execute in numeric order. Phases 2 and 3 can run in parallel (both depend
 | 5. Question Prediction | 0/2 | Not started | - |
 | 6. Orchestration Pipeline | 0/2 | Not started | - |
 | 7. Mock Defence | 0/2 | Not started | - |
-| 8. Dynamic Agents | 0/1 | Not started | - |
+| 8. Dynamic Agents | 0/2 | Not started | - |
