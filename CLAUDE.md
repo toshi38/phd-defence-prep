@@ -11,8 +11,8 @@ Users run Claude Code with `claude --plugin-dir .` (or simply `claude` if the pr
 - `/defence-prep:setup` -- Guided setup for creating or updating configuration
 - `/defence-prep:status` -- Show current preparation status and pipeline progress
 - `/defence-prep:validate` -- Deep configuration validation with fix suggestions
-- `/defence-prep:prepare` -- Run the full preparation pipeline (coming soon)
-- `/defence-prep:mock-defence` -- Start an interactive mock defence session (coming soon)
+- `/defence-prep:prepare` -- Run the full preparation pipeline
+- `/defence-prep:mock-defence` -- Start an interactive mock defence session
 
 For OpenCode users, commands use hyphens instead of colons: `/defence-prep-setup`, `/defence-prep-status`, `/defence-prep-validate`, `/defence-prep-prepare`, `/defence-prep-mock-defence`.
 

@@ -8,8 +8,9 @@ A multi-agent system for [Claude Code](https://code.claude.com/) and [OpenCode](
 2. **Research** -- The system researches each opponent's publications and areas of expertise
 3. **Analyze** -- Your thesis is analyzed for methodology, literature gaps, logical vulnerabilities, and overlap with opponent research
 4. **Prepare** -- Predicted questions are generated with suggested responses and preparation materials
+5. **Practice** -- Interactive mock defence sessions with real-time evaluation and feedback
 
-> Steps 1-4 are available now. Run `/defence-prep:prepare` to execute the full pipeline automatically. Step 5 (mock defence) is coming in a future phase.
+> All steps are available now. Run `/defence-prep:prepare` to execute the full pipeline automatically, then `/defence-prep:mock-defence` to practice with a mock defence session.
 
 ## Getting Started
 
@@ -98,7 +99,7 @@ See `defence-config.example.yaml` for a fully annotated example with all fields 
 | `/defence-prep:status` | Show config and pipeline status | Available |
 | `/defence-prep:validate` | Deep validation of config, files, and MCP servers | Available |
 | `/defence-prep:prepare` | Run the full preparation pipeline | Available |
-| `/defence-prep:mock-defence` | Start an interactive mock defence session | Coming soon |
+| `/defence-prep:mock-defence` | Start an interactive mock defence session | Available |
 
 ## Using with OpenCode
 
@@ -130,11 +131,13 @@ The system creates a `.defence/` directory in the project root (gitignored by de
 
 ```
 .defence/
-  thesis/          # Parsed thesis content and analysis
-  opponent/        # Opponent research profiles
-  analysis/        # Methodology, literature, logic, and overlap analyses
-  mock-sessions/   # Recorded mock defence sessions
-  status.json      # Pipeline state tracking
+  thesis/              # Parsed thesis content and analysis
+  opponent/            # Opponent research profiles
+  analysis/            # Methodology, literature, logic, and overlap analyses
+  mock-sessions/       # Recorded mock defence sessions
+    {date}-{seq}/      #   Per-session folder (transcript, summary, report card)
+    progress.md        #   Cumulative progress across all sessions
+  status.json          # Pipeline state tracking
 ```
 
 To track output in git, remove `.defence/` from `.gitignore`.
@@ -375,6 +378,59 @@ After a complete pipeline run, your preparation materials are in `.defence/`:
 | `analysis/questions/suggested-responses.md` | Model answers (consult when ready) |
 
 Each JSON file has a corresponding `.md` file for human-readable review.
+
+## Mock Defence
+
+Practice your defence with an interactive mock session where the system plays examiner, calibrated to your opponent's research profile.
+
+### Starting a Session
+
+```
+/defence-prep:mock-defence
+```
+
+The system will:
+1. Verify the preparation pipeline is complete (run `/defence-prep:prepare` first if needed)
+2. Load your opponent's profile and predicted questions
+3. Ask how many questions you want to practice (default: 10)
+4. Begin the Q&A session with questions ordered by likelihood
+
+### During the Session
+
+For each question, the examiner:
+- Frames the question from the opponent's research perspective
+- Waits for your free-form answer
+- Evaluates your answer on four dimensions: completeness, accuracy, specificity, and self-awareness
+- Asks follow-up questions if your answer is incomplete or raises new threads
+- Offers to show the model answer after evaluation
+
+**Controls:**
+- Say **"skip"** to move to the next question (skipped questions come back for a second pass at the end)
+- Say **"move on"** to end follow-up questions on the current topic
+- The session saves progress after each question, so you can resume if interrupted
+
+### Resuming a Session
+
+If you have an unfinished session, running `/defence-prep:mock-defence` will offer to resume where you left off or start fresh.
+
+### Session Output
+
+Each session creates files in `.defence/mock-sessions/{date}-{seq}/`:
+
+| File | Description |
+|------|-------------|
+| `transcript.md` | Full Q&A transcript with questions, your answers, and evaluations |
+| `summary.md` | Session summary with strong areas, weak areas, and recommended study focus |
+| `report-card.md` | Skipped questions and areas where you moved on -- topics to revisit |
+
+A cumulative `progress.md` in `.defence/mock-sessions/` tracks progress across all sessions.
+
+### Tips
+
+- Start with a shorter session (5 questions) to get comfortable with the format
+- Focus on "very likely" questions first -- these are the highest priority
+- Review your report card between sessions to target weak areas
+- Try answering without looking at preparation guidance first, then compare
 
 ## Development
 
