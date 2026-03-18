@@ -68,9 +68,9 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Dynamic Agents
 
-- [ ] **DYNA-01**: System reads thesis content and identifies key topics/methods requiring specialized analysis
-- [ ] **DYNA-02**: System generates specialized sub-agent prompts based on discovered thesis topics
-- [ ] **DYNA-03**: Base/template agents exist for common defence patterns (methodology, literature, theory)
+- [x] **DYNA-01**: System reads thesis content and identifies key topics/methods requiring specialized analysis
+- [x] **DYNA-02**: System generates specialized sub-agent prompts based on discovered thesis topics
+- [x] **DYNA-03**: Base/template agents exist for common defence patterns (methodology, literature, theory)
 
 ### Documentation
 
@@ -167,9 +167,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 | MOCK-05 | Phase 7: Mock Defence | Pending |
 | MOCK-06 | Phase 7: Mock Defence | Pending |
 | DOCS-02 | Phase 7: Mock Defence | Pending |
-| DYNA-01 | Phase 8: Dynamic Agents | Pending |
-| DYNA-02 | Phase 8: Dynamic Agents | Pending |
-| DYNA-03 | Phase 8: Dynamic Agents | Pending |
+| DYNA-01 | Phase 8: Dynamic Agents | Complete |
+| DYNA-02 | Phase 8: Dynamic Agents | Complete |
+| DYNA-03 | Phase 8: Dynamic Agents | Complete |
 
 **Coverage:**
 - v1 requirements: 48 total
