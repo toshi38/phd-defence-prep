@@ -376,8 +376,62 @@ After a complete pipeline run, your preparation materials are in `.defence/`:
 | `analysis/overlap/overlap-analysis.json` | Opponent-thesis overlap mapping |
 | `analysis/questions/predicted-questions.md` | Predicted questions with preparation guidance |
 | `analysis/questions/suggested-responses.md` | Model answers (consult when ready) |
+| `analysis/dynamic/` | Dynamic specialist analysis (if generated) |
 
 Each JSON file has a corresponding `.md` file for human-readable review.
+
+## Dynamic Agents
+
+The system can generate specialized analysis agents tailored to your thesis's specific topics and methods. While the four base analysis agents (methodology, literature, logic, overlap) provide broad coverage, dynamic agents go deeper on thesis-specific topics that a domain-expert opponent would probe.
+
+### How It Works
+
+1. **Topic Detection** -- The system reads your parsed thesis and existing analysis findings to identify topics requiring specialist critique (e.g., specific statistical methods, theoretical frameworks, interdisciplinary bridges)
+2. **Prompt Generation** -- For each detected topic, a specialized agent prompt is generated from a base template, customized with your thesis context and opponent expertise
+3. **Agent Execution** -- Each generated agent analyzes your thesis from its specialist perspective, producing findings that integrate with the existing analysis output
+
+Dynamic agents are **optional and additive** -- the base analysis pipeline works without them. They run as part of `/defence-prep:prepare` when the base analysis is complete.
+
+### What Gets Detected
+
+The system looks for:
+
+- **Specific methods** -- Named statistical or analytical methods (e.g., Bayesian inference, structural equation modeling, grounded theory)
+- **Theoretical frameworks** -- Named frameworks or models used in the thesis (e.g., Activity Theory, TAM, Actor-Network Theory)
+- **Interdisciplinary bridges** -- Cross-discipline concept translations or methodology combinations
+- **Domain techniques** -- Field-specific techniques that require specialist knowledge to critique
+
+Topics must be specific and substantive -- generic concepts like "research methodology" do not qualify. The system caps at 5 specialized agents maximum.
+
+### Output
+
+Dynamic agent output appears in `.defence/analysis/dynamic/`:
+
+```
+.defence/analysis/dynamic/
+  topics-detected.json          # Detected topics with rationale
+  generated-agents/             # Generated specialist agent prompts
+    {topic-slug}.md             # Each generated prompt (inspectable)
+    {topic-slug}.meta.json      # Generation metadata
+  results/                      # Specialist analysis output
+    {topic-slug}/
+      dynamic-analysis.json     # Findings (BaseFinding format with DYNA- prefix)
+      dynamic-analysis.md       # Human-readable specialist critique
+```
+
+Dynamic findings use the same format as base analysis findings (with a `DYNA-` ID prefix), so they integrate seamlessly with the question prediction pipeline.
+
+### Base Templates
+
+Three templates cover common specialization patterns:
+
+| Template | Use Case | Example |
+|----------|----------|---------|
+| Methodology deep-dive | Specific analytical methods | Bayesian MCMC convergence diagnostics |
+| Theoretical framework | Named frameworks and models | TAM construct validity |
+| Interdisciplinary | Cross-discipline bridges | CS thesis using psychology frameworks |
+
+Generated prompts are written to disk and can be reviewed or edited before execution.
 
 ## Mock Defence
 
