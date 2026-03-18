@@ -19,7 +19,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [ ] **Phase 5: Question Prediction** - Generate opponent-specific predicted questions with preparation talking points and separate suggested responses
 - [ ] **Phase 6: Orchestration Pipeline** - Coordinate all sub-agents into a single automated pipeline with persistence and progress reporting
 - [ ] **Phase 7: Mock Defence** - Interactive Q&A sessions where the system plays examiner, evaluates answers, and provides session summaries; completes user-facing action documentation
-- [ ] **Phase 8: Dynamic Agents** - Generate specialized analysis agents based on discovered thesis topics and methods
+- [x] **Phase 8: Dynamic Agents** - Generate specialized analysis agents based on discovered thesis topics and methods
 
 ## Phase Details
 
@@ -151,8 +151,8 @@ Plans:
 **Plans**: 2 plans
 
 Plans:
-- [ ] 08-01-PLAN.md — Dynamic agent TypeScript module: zod schemas (DynamicTopic, DynamicFinding, DynamicAnalysis), topic detector, template-based prompt generator, output writer, three base templates, barrel exports, and tests
-- [ ] 08-02-PLAN.md — Dynamic agent coordinator prompt (detect-generate-execute cycle via context:fork) and README dynamic agents documentation
+- [x] 08-01-PLAN.md — Dynamic agent TypeScript module: zod schemas (DynamicTopic, DynamicFinding, DynamicAnalysis), topic detector, template-based prompt generator, output writer, three base templates, barrel exports, and tests
+- [x] 08-02-PLAN.md — Dynamic agent coordinator prompt (detect-generate-execute cycle via context:fork) and README dynamic agents documentation
 
 ## Progress
 
@@ -168,4 +168,4 @@ Phases execute in numeric order. Phases 2 and 3 can run in parallel (both depend
 | 5. Question Prediction | 0/2 | Not started | - |
 | 6. Orchestration Pipeline | 0/2 | Not started | - |
 | 7. Mock Defence | 0/2 | Not started | - |
-| 8. Dynamic Agents | 0/2 | Not started | - |
+| 8. Dynamic Agents | 2/2 | Complete | 2026-03-18 |
